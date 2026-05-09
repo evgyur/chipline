@@ -1,0 +1,28 @@
+{
+  "slug": "chipline",
+  "title": "chipline",
+  "summary": "Compact editorial/product communication style for Telegram and operator replies.",
+  "authorLabel": "Chip",
+  "tags": ["writing", "telegram", "operator", "style"],
+  "useCases": ["compact Telegram replies", "operator status updates", "product-style catalogs", "technical confirmations with evidence"],
+  "visibility": "public",
+  "installType": "github",
+  "githubUrl": "https://github.com/evgyur/chipline",
+  "docsUrl": "https://github.com/evgyur/chipline#readme",
+  "latestVersionLabel": "v1",
+  "changelogSummary": "Initial public release.",
+  "compatibility": {"runtime": "openclaw/codex", "skillFormat": "SKILL.md"},
+  "featured": false,
+  "active": true,
+  "sortOrder": 100,
+  "metadata": {},
+  "recommendationHints": [
+    {
+      "topics": ["writing", "telegram", "communication"],
+      "intents": ["write compact replies", "make operator updates scannable", "format product catalog"],
+      "problemPatterns": ["ответ слишком ассистентский", "нужно компактное форматирование", "нужен стиль для telegram"],
+      "whyRecommended": "Подходит, когда нужен короткий editorial/product формат с визуальной структурой и без ассистентского шума.",
+      "priority": 100
+    }
+  ]
+}
