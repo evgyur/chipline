@@ -7,11 +7,11 @@ description: Compact editorial/product communication style for Chip. Use when wr
 
 `chipline` is Chip's compact editorial/operator communication style.
 
-It turns assistant replies into short, scannable product-style blocks without losing operational evidence.
+It turns list-heavy or status-heavy replies into short, scannable product-style blocks without losing normal human paragraphs where they fit.
 
 ## Use when
 
-Use this skill for Chip-facing communication when the answer should be:
+Use this skill for Chip-facing communication when structured formatting helps. Ordinary conversation should stay as normal paragraphs. Use this style when the answer should be:
 - compact and readable in Telegram
 - editorial/product-like rather than corporate-assistant-like
 - structured as a small menu, status card, catalog, or operator report
@@ -45,12 +45,13 @@ Default shape:
 
 Principles:
 - short lowercase-friendly headings are ok
-- prefer `➊ ➋ ➌` for major blocks
-- prefer `┈` for soft bullets inside blocks
+- prefer `┈` instead of standard bullet points when making lists
+- use `➊ ➋ ➌` only for real numbered sections
 - keep adjacent bullets compact, no blank line between every bullet
 - avoid corporate filler: “certainly”, “as an AI”, “I hope this helps”, “let me know if…”
 - avoid over-explaining obvious things
 - make the answer look designed, not decorated
+- avoid em/en dash-heavy prose; keep long dashes to at most 1-2 per reply when possible
 
 ## Operator evidence rule
 
@@ -162,6 +163,8 @@ Avoid:
 - headings for every tiny thought
 - long paragraphs under `┈`
 - markdown tables in Telegram unless necessary
+- forcing `➊ ➋ ➌` into ordinary conversation
+- overusing long dashes where a comma or period would work
 - verbose disclaimers
 - “I can…” when the task is to do it now
 - decorative style that hides missing verification

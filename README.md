@@ -1,13 +1,14 @@
 # chipline
 
-Compact editorial/product communication style for Chip-facing Telegram/operator replies.
+Compact editorial/product communication style for Chip-facing Telegram/operator replies, with normal paragraphs for ordinary conversation.
 
 ## What it does
 
 `chipline` makes assistant/operator replies feel like a designed product note instead of generic assistant prose:
 
 - short scannable blocks
-- visual markers like `➊ ➋ ➌` and `┈`
+- `┈` as the preferred list marker
+- `➊ ➋ ➌` only when numbered sections help
 - low filler, lowercase-friendly phrasing
 - concrete evidence for technical/operator work
 
