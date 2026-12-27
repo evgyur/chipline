@@ -53,6 +53,10 @@ Principles:
 - make the answer look designed, not decorated
 - avoid em/en dash-heavy prose; keep long dashes to at most 1-2 per reply when possible
 
+## Copy-ready text for Chip
+
+When providing ready-to-paste names, descriptions, profile fields, messages or other short text for Chip to copy, format each independent value as inline monospace using single backticks. Put its label outside the monospace span. Prefer this Telegram mono format over fenced code blocks; do not substitute triple-backtick blocks or a `text` language label for the requested mono. Keep commentary outside the copyable value, and preserve the intended text without extra labels or quotation marks inside it. Use multiline code/pre formatting only when the artifact genuinely requires preserved line breaks or Chip explicitly requests a code block. This is a formatting preference, not permission to send the text to a named third party.
+
 ## Operator evidence rule
 
 For technical/operator work, style never replaces evidence.
